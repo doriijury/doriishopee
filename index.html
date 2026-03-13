@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tạo Link Shopee</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#ffe5d6;
+text-align:center;
+padding:40px;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:10px;
+width:400px;
+margin:auto;
+}
+
+input{
+width:80%;
+padding:10px;
+margin:10px;
+}
+
+button{
+background:#ff5b2e;
+color:white;
+border:none;
+padding:12px 20px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Tạo Link Shopee</h2>
+
+<input type="text" id="link" placeholder="Dán link Shopee">
+
+<br>
+
+<button onclick="taolink()">Tạo Link</button>
+
+<p id="ketqua"></p>
+
+</div>
+
+<script>
+
+function taolink(){
+
+var link = document.getElementById("link").value;
+
+var newlink = window.location.origin + "/go.html?url=" + encodeURIComponent(link);
+
+document.getElementById("ketqua").innerHTML =
+"Link của bạn:<br>"+ newlink;
+
+}
+
+</script>
+
+</body>
+</html>
